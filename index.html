@@ -8,154 +8,222 @@
 <meta property="og:title" content="Amar Systems: your software, maintained by AI agents">
 <meta property="og:description" content="No engineers on your team. A managed agent fleet fixes, ships and runs your software. Flat monthly subscription, AI usage at cost.">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Amar Systems","legalName":"Amar Systems Ltd","url":"https://amarsystems.co.uk","identifier":{"@type":"PropertyValue","propertyID":"Companies House company number","value":"17364663"},"foundingDate":"2026-07-27","email":"yousef@amar.io","address":{"@type":"PostalAddress","streetAddress":"71-75 Shelton Street, Covent Garden","addressLocality":"London","postalCode":"WC2H 9JQ","addressCountry":"GB"},"description":"A managed fleet of AI agents that maintains and improves software for companies without engineering teams. Flat monthly subscription; AI model usage passed through at cost."}
+{"@context":"https://schema.org","@type":"Organization","name":"Amar Systems","legalName":"Amar Systems Ltd","url":"https://amarsystems.co.uk","identifier":{"@type":"PropertyValue","propertyID":"Companies House company number","value":"17364663"},"foundingDate":"2026-07-27","email":"yousef@amarsystems.co.uk","address":{"@type":"PostalAddress","streetAddress":"71-75 Shelton Street, Covent Garden","addressLocality":"London","postalCode":"WC2H 9JQ","addressCountry":"GB"},"description":"A managed fleet of AI agents that maintains and improves software for companies without engineering teams. Flat monthly subscription; AI model usage passed through at cost."}
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','ui-sans-serif','system-ui'],mono:['JetBrains Mono','ui-monospace']},colors:{brand:{50:'#eef4ff',100:'#dbe6ff',400:'#6f8dff',500:'#4f6bff',600:'#3a50f0',700:'#2f3fd0'}}}}}</script>
+<style>
+  .grid-bg{background-image:linear-gradient(to right,rgba(15,23,42,.05) 1px,transparent 1px),linear-gradient(to bottom,rgba(15,23,42,.05) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse 70% 60% at 50% 0%,#000 60%,transparent 100%)}
+  .glow{background:radial-gradient(600px 300px at 50% 0%,rgba(79,107,255,.18),transparent 70%)}
+  .pulse{animation:p 1.6s ease-in-out infinite}@keyframes p{0%,100%{opacity:.35}50%{opacity:1}}
+</style>
 </head>
-<body class="bg-white text-gray-900 antialiased">
+<body class="bg-white font-sans text-slate-900 antialiased">
 
-<header class="absolute inset-x-0 top-0 z-50">
-  <nav class="mx-auto flex max-w-7xl items-center justify-between p-6 lg:px-8">
-    <a href="#" class="flex items-center gap-2 text-white font-semibold tracking-tight">
-      <svg class="h-7 w-7 text-indigo-400" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="16" cy="7" r="3.2"/><circle cx="7" cy="23" r="3.2"/><circle cx="25" cy="23" r="3.2"/><path d="M14.4 9.8 8.6 20.2M17.6 9.8l5.8 10.4M10.2 23h11.6"/></svg>
+<header class="sticky top-0 z-50 border-b border-slate-200/70 bg-white/80 backdrop-blur">
+  <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+    <a href="#" class="flex items-center gap-2 font-semibold tracking-tight">
+      <span class="grid h-7 w-7 place-items-center rounded-lg bg-slate-900 text-white"><svg class="h-4 w-4" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3"><circle cx="16" cy="7" r="3"/><circle cx="7" cy="24" r="3"/><circle cx="25" cy="24" r="3"/><path d="M14.5 9.8 8.6 21M17.5 9.8 23.4 21M10 24h12"/></svg></span>
       Amar Systems
     </a>
-    <div class="hidden gap-x-10 text-sm font-semibold text-gray-300 sm:flex">
-      <a href="#how" class="hover:text-white">How it works</a>
-      <a href="#pricing" class="hover:text-white">Pricing</a>
-      <a href="#faq" class="hover:text-white">FAQ</a>
+    <div class="hidden gap-8 text-sm text-slate-600 md:flex">
+      <a href="#product" class="hover:text-slate-900">Product</a>
+      <a href="#how" class="hover:text-slate-900">How it works</a>
+      <a href="#pricing" class="hover:text-slate-900">Pricing</a>
+      <a href="#faq" class="hover:text-slate-900">FAQ</a>
     </div>
-    <a href="https://amar.io/meet" class="rounded-md bg-white/10 px-3.5 py-2 text-sm font-semibold text-white hover:bg-white/20">Book a call</a>
+    <a href="https://amar.io/meet" class="rounded-full bg-slate-900 px-4 py-2 text-sm font-medium text-white hover:bg-slate-700">Book a demo</a>
   </nav>
 </header>
 
 <main>
   <!-- Hero -->
-  <section class="relative isolate overflow-hidden bg-gray-900 pt-36 pb-28 sm:pt-44 sm:pb-36">
-    <div class="absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80" aria-hidden="true">
-      <div class="relative left-[calc(50%-11rem)] aspect-[1155/678] w-[36rem] -translate-x-1/2 rotate-[30deg] bg-gradient-to-tr from-[#34d399] to-[#6366f1] opacity-25 sm:left-[calc(50%-30rem)] sm:w-[72rem]" style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"></div>
-    </div>
-    <div class="mx-auto max-w-3xl px-6 text-center">
-      <p class="mb-6 inline-flex rounded-full px-3 py-1 text-sm text-gray-300 ring-1 ring-white/15">Managed AI engineering for non-tech companies</p>
-      <h1 class="text-4xl font-bold tracking-tight text-white sm:text-6xl">Your software, maintained by AI agents.</h1>
-      <p class="mt-6 text-lg leading-8 text-gray-300">No engineers on your team. We set up a fleet of AI agents on your systems that fixes bugs, ships the changes you ask for and keeps everything running, day and night.</p>
-      <div class="mt-10 flex items-center justify-center gap-x-6">
-        <a href="https://amar.io/meet" class="rounded-md bg-indigo-500 px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-indigo-400">Book a free call</a>
-        <a href="#how" class="text-sm font-semibold leading-6 text-white">How it works <span aria-hidden="true">→</span></a>
+  <section class="relative overflow-hidden">
+    <div class="grid-bg absolute inset-0 -z-10"></div><div class="glow absolute inset-0 -z-10"></div>
+    <div class="mx-auto max-w-6xl px-6 pt-20 pb-16 text-center sm:pt-28">
+      <a href="#how" class="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-600 shadow-sm"><span class="h-1.5 w-1.5 rounded-full bg-emerald-500 pulse"></span>Agents shipping in production today</a>
+      <h1 class="mx-auto mt-6 max-w-4xl text-5xl font-extrabold tracking-tight sm:text-7xl">Your software team,<br><span class="text-brand-600">without the team.</span></h1>
+      <p class="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-600">A managed fleet of AI agents that fixes your bugs, ships the changes you ask for and keeps your systems running, day and night. Built for companies that run on software but don't want to hire engineers.</p>
+      <div class="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
+        <a href="https://amar.io/meet" class="rounded-full bg-brand-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-brand-600/25 hover:bg-brand-700">Book a demo</a>
+        <a href="#how" class="rounded-full border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-800 hover:border-slate-400">See how it works</a>
       </div>
-    </div>
-    <div class="absolute inset-x-0 top-[calc(100%-13rem)] -z-10 transform-gpu overflow-hidden blur-3xl sm:top-[calc(100%-30rem)]" aria-hidden="true">
-      <div class="relative left-[calc(50%+3rem)] aspect-[1155/678] w-[36rem] -translate-x-1/2 bg-gradient-to-tr from-[#34d399] to-[#6366f1] opacity-20 sm:left-[calc(50%+36rem)] sm:w-[72rem]" style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"></div>
+
+      <!-- Product mock -->
+      <div id="product" class="relative mx-auto mt-16 max-w-4xl">
+        <div class="absolute -inset-4 -z-10 rounded-[28px] bg-gradient-to-b from-brand-100/70 to-transparent blur-2xl"></div>
+        <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white text-left shadow-2xl shadow-slate-900/10">
+          <div class="flex items-center gap-2 border-b border-slate-100 bg-slate-50 px-4 py-3">
+            <span class="h-3 w-3 rounded-full bg-slate-200"></span><span class="h-3 w-3 rounded-full bg-slate-200"></span><span class="h-3 w-3 rounded-full bg-slate-200"></span>
+            <span class="ml-3 text-xs text-slate-400">Your board</span>
+          </div>
+          <div class="grid gap-0 md:grid-cols-5">
+            <div class="border-b border-slate-100 p-5 md:col-span-2 md:border-b-0 md:border-r">
+              <p class="text-xs font-semibold uppercase tracking-wide text-slate-400">You asked</p>
+              <div class="mt-3 rounded-xl border border-slate-200 p-4">
+                <p class="text-sm font-semibold">Invoices show last month's VAT rate</p>
+                <p class="mt-1 text-sm text-slate-500">Some customers are getting the old rate on their PDF. Can you fix it before Friday's run?</p>
+                <div class="mt-3 flex gap-2"><span class="rounded-md bg-rose-50 px-2 py-0.5 text-xs font-medium text-rose-600">Bug</span><span class="rounded-md bg-slate-100 px-2 py-0.5 text-xs text-slate-500">Invoicing</span></div>
+              </div>
+            </div>
+            <div class="p-5 md:col-span-3">
+              <p class="text-xs font-semibold uppercase tracking-wide text-slate-400">Agent at work</p>
+              <ol class="mt-3 space-y-3 font-mono text-[13px]">
+                <li class="flex items-start gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-emerald-100 text-emerald-600">✓</span><span>Reproduced it on staging</span></li>
+                <li class="flex items-start gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-emerald-100 text-emerald-600">✓</span><span>Found the cached rate table, wrote the fix</span></li>
+                <li class="flex items-start gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-emerald-100 text-emerald-600">✓</span><span>Added 3 tests, full suite green</span></li>
+                <li class="flex items-start gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-emerald-100 text-emerald-600">✓</span><span>Preview deployed with a sample invoice attached</span></li>
+                <li class="flex items-start gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-brand-100 text-brand-600"><span class="h-1.5 w-1.5 rounded-full bg-brand-600 pulse"></span></span><span class="text-slate-500">Waiting for your OK to go live</span></li>
+              </ol>
+              <div class="mt-5 flex gap-2"><span class="rounded-full bg-slate-900 px-4 py-1.5 text-xs font-semibold text-white">Approve and ship</span><span class="rounded-full border border-slate-200 px-4 py-1.5 text-xs font-semibold text-slate-600">Ask for changes</span></div>
+            </div>
+          </div>
+        </div>
+        <p class="mt-3 text-xs text-slate-400">Illustration of a typical request.</p>
+      </div>
     </div>
   </section>
 
-  <!-- Features -->
-  <section class="py-24 sm:py-32">
-    <div class="mx-auto max-w-7xl px-6 lg:px-8">
-      <div class="mx-auto max-w-2xl sm:text-center">
-        <h2 class="text-base font-semibold leading-7 text-indigo-600">An engineering team, without hiring one</h2>
-        <p class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Everything a dev team does, done by agents</p>
-        <p class="mt-6 text-lg leading-8 text-gray-600">Your business runs on software. Hiring engineers to look after it is slow, expensive and hard to judge. Our agents do the work, and we keep an eye on them.</p>
+  <!-- Stats -->
+  <section class="border-y border-slate-100 bg-slate-50/60">
+    <div class="mx-auto grid max-w-6xl grid-cols-1 gap-8 px-6 py-12 text-center sm:grid-cols-3">
+      <div><p class="text-4xl font-extrabold tracking-tight">3,200+</p><p class="mt-1 text-sm text-slate-500">changes shipped by our agents in the last 30 days</p></div>
+      <div><p class="text-4xl font-extrabold tracking-tight">3</p><p class="mt-1 text-sm text-slate-500">production codebases they maintain today</p></div>
+      <div><p class="text-4xl font-extrabold tracking-tight">0</p><p class="mt-1 text-sm text-slate-500">engineers you need to hire</p></div>
+    </div>
+  </section>
+
+  <!-- Bento features -->
+  <section class="py-24">
+    <div class="mx-auto max-w-6xl px-6">
+      <div class="max-w-2xl">
+        <p class="text-sm font-semibold text-brand-600">Everything a dev team does</p>
+        <h2 class="mt-2 text-4xl font-bold tracking-tight">Ask in plain English. Get working software.</h2>
+        <p class="mt-4 text-lg text-slate-600">Hiring engineers to look after your software is slow, expensive and hard to judge. Our agents do the work; we keep an eye on them.</p>
       </div>
-      <dl class="mx-auto mt-16 grid max-w-2xl grid-cols-1 gap-x-8 gap-y-12 text-base leading-7 text-gray-600 sm:grid-cols-2 lg:mx-0 lg:max-w-none lg:grid-cols-3">
-        <div class="relative pl-10"><dt class="font-semibold text-gray-900"><svg class="absolute left-0 top-1 h-6 w-6 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke-width="1.6" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M8.6 20.2a7.5 7.5 0 0 0 6.8 0M12 3v2.2M5.6 5.6l1.6 1.6M18.4 5.6l-1.6 1.6M7 13a5 5 0 0 1 10 0v2a5 5 0 0 1-10 0v-2z"/></svg>Bugs fixed for you</dt><dd class="mt-1">Report a problem in plain English. An agent reproduces it, fixes it and tests the fix before anything changes.</dd></div>
-        <div class="relative pl-10"><dt class="font-semibold text-gray-900"><svg class="absolute left-0 top-1 h-6 w-6 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke-width="1.6" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.6 2.25a14.98 14.98 0 0 0-12 6.75m12-6.75a14.98 14.98 0 0 1 6 12M9.75 15a3 3 0 1 1-4.5 2.6L3 21l3.4-2.25"/></svg>Features on request</dt><dd class="mt-1">Ask for a change on a board or in chat. The agents build it and show you a working preview first.</dd></div>
-        <div class="relative pl-10"><dt class="font-semibold text-gray-900"><svg class="absolute left-0 top-1 h-6 w-6 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke-width="1.6" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12h4l2-6 4 12 2-6h7.5"/></svg>Watched around the clock</dt><dd class="mt-1">Agents monitor errors, logs and uptime, and fix what breaks before your customers notice.</dd></div>
-        <div class="relative pl-10"><dt class="font-semibold text-gray-900"><svg class="absolute left-0 top-1 h-6 w-6 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke-width="1.6" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M12 2.7a11.96 11.96 0 0 1-8.25 3.3c0 5.6 3.5 10.4 8.25 12.3 4.75-1.9 8.25-6.7 8.25-12.3A11.96 11.96 0 0 1 12 2.7z"/></svg>Kept up to date</dt><dd class="mt-1">Dependencies, security patches and hosting stay current, so your systems never quietly rot.</dd></div>
-        <div class="relative pl-10"><dt class="font-semibold text-gray-900"><svg class="absolute left-0 top-1 h-6 w-6 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke-width="1.6" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zm10 3a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>You approve what goes live</dt><dd class="mt-1">You set the rules for what agents may change alone and what waits for your yes.</dd></div>
-        <div class="relative pl-10"><dt class="font-semibold text-gray-900"><svg class="absolute left-0 top-1 h-6 w-6 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke-width="1.6" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25z"/></svg>Your code stays yours</dt><dd class="mt-1">Everything lives in your own accounts. Stop any time and keep all of it.</dd></div>
-      </dl>
+      <div class="mt-12 grid gap-4 md:grid-cols-3">
+        <div class="rounded-2xl border border-slate-200 p-7 md:col-span-2">
+          <p class="text-sm font-semibold text-brand-600">Fixes and features</p>
+          <h3 class="mt-2 text-xl font-semibold">From request to preview, without a meeting</h3>
+          <p class="mt-2 text-slate-600">Describe what you need on a board or in chat. An agent reproduces it, writes the change, tests it and shows you a working preview before anything goes live.</p>
+        </div>
+        <div class="rounded-2xl bg-slate-900 p-7 text-white">
+          <p class="text-sm font-semibold text-brand-400">Always on</p>
+          <h3 class="mt-2 text-xl font-semibold">Watched day and night</h3>
+          <p class="mt-2 text-slate-300">Agents monitor errors, logs and uptime, and fix what breaks before your customers notice.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 p-7">
+          <p class="text-sm font-semibold text-brand-600">Upkeep</p>
+          <h3 class="mt-2 text-xl font-semibold">Never quietly rots</h3>
+          <p class="mt-2 text-slate-600">Dependencies, security patches and hosting stay current.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 p-7">
+          <p class="text-sm font-semibold text-brand-600">Control</p>
+          <h3 class="mt-2 text-xl font-semibold">You approve what ships</h3>
+          <p class="mt-2 text-slate-600">You set what agents may change alone and what waits for your yes.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 p-7">
+          <p class="text-sm font-semibold text-brand-600">Ownership</p>
+          <h3 class="mt-2 text-xl font-semibold">Your code stays yours</h3>
+          <p class="mt-2 text-slate-600">Everything lives in your own accounts. Leave any time and keep all of it.</p>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- How it works -->
-  <section id="how" class="bg-gray-50 py-24 sm:py-32">
-    <div class="mx-auto max-w-7xl px-6 lg:px-8">
-      <div class="mx-auto max-w-2xl sm:text-center">
-        <h2 class="text-base font-semibold leading-7 text-indigo-600">How it works</h2>
-        <p class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Live in weeks, not a hiring cycle</p>
-      </div>
-      <ol class="mx-auto mt-16 grid max-w-2xl grid-cols-1 gap-8 lg:max-w-none lg:grid-cols-3">
-        <li class="rounded-2xl bg-white p-8 ring-1 ring-gray-200"><span class="text-sm font-semibold text-indigo-600">01</span><h3 class="mt-2 text-lg font-semibold">We set it up</h3><p class="mt-2 text-gray-600">We connect the agents to your code, hosting and tools, and agree with you what they may change on their own.</p></li>
-        <li class="rounded-2xl bg-white p-8 ring-1 ring-gray-200"><span class="text-sm font-semibold text-indigo-600">02</span><h3 class="mt-2 text-lg font-semibold">You ask, they ship</h3><p class="mt-2 text-gray-600">Describe what you need in plain English. The agents write the change, test it and show you before it goes live.</p></li>
-        <li class="rounded-2xl bg-white p-8 ring-1 ring-gray-200"><span class="text-sm font-semibold text-indigo-600">03</span><h3 class="mt-2 text-lg font-semibold">They keep it running</h3><p class="mt-2 text-gray-600">Errors, updates and small fixes are handled day and night. You hear about what matters.</p></li>
+  <section id="how" class="bg-slate-50/60 py-24">
+    <div class="mx-auto max-w-6xl px-6">
+      <div class="max-w-2xl"><p class="text-sm font-semibold text-brand-600">How it works</p><h2 class="mt-2 text-4xl font-bold tracking-tight">Live in weeks, not a hiring cycle</h2></div>
+      <ol class="mt-12 grid gap-6 md:grid-cols-3">
+        <li class="rounded-2xl border border-slate-200 bg-white p-7"><span class="font-mono text-sm text-brand-600">01</span><h3 class="mt-3 text-lg font-semibold">We set it up</h3><p class="mt-2 text-slate-600">We connect the agents to your code, hosting and tools, and agree the rules of what they may change on their own.</p></li>
+        <li class="rounded-2xl border border-slate-200 bg-white p-7"><span class="font-mono text-sm text-brand-600">02</span><h3 class="mt-3 text-lg font-semibold">You ask, they ship</h3><p class="mt-2 text-slate-600">Requests go in as plain English. Tested changes come back as previews for you to approve.</p></li>
+        <li class="rounded-2xl border border-slate-200 bg-white p-7"><span class="font-mono text-sm text-brand-600">03</span><h3 class="mt-3 text-lg font-semibold">They keep it running</h3><p class="mt-2 text-slate-600">Errors, updates and small fixes are handled around the clock. You hear about what matters.</p></li>
       </ol>
     </div>
   </section>
 
-  <!-- In production -->
-  <section class="py-24 sm:py-32">
-    <div class="mx-auto max-w-7xl px-6 lg:px-8">
-      <div class="mx-auto max-w-2xl sm:text-center">
-        <h2 class="text-base font-semibold leading-7 text-indigo-600">In production today</h2>
-        <p class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Real businesses already run on it</p>
+  <!-- Compare -->
+  <section class="py-24">
+    <div class="mx-auto max-w-4xl px-6">
+      <div class="text-center"><p class="text-sm font-semibold text-brand-600">Why agents</p><h2 class="mt-2 text-4xl font-bold tracking-tight">Hiring a developer vs. Amar Systems</h2></div>
+      <div class="mt-12 overflow-hidden rounded-2xl border border-slate-200">
+        <table class="w-full text-left text-sm">
+          <thead class="bg-slate-50 text-slate-500"><tr><th class="px-6 py-4 font-medium"></th><th class="px-6 py-4 font-medium">Hiring a developer</th><th class="px-6 py-4 font-semibold text-slate-900">Amar Systems</th></tr></thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr><td class="px-6 py-4 font-medium">Time to start</td><td class="px-6 py-4 text-slate-500">Months of recruiting</td><td class="px-6 py-4">Weeks to set up</td></tr>
+            <tr><td class="px-6 py-4 font-medium">Hours</td><td class="px-6 py-4 text-slate-500">Office hours, holidays, sick days</td><td class="px-6 py-4">Day and night</td></tr>
+            <tr><td class="px-6 py-4 font-medium">Judging the work</td><td class="px-6 py-4 text-slate-500">Hard without technical staff</td><td class="px-6 py-4">Tested previews you can click</td></tr>
+            <tr><td class="px-6 py-4 font-medium">If they leave</td><td class="px-6 py-4 text-slate-500">Knowledge walks out the door</td><td class="px-6 py-4">Everything stays in your accounts</td></tr>
+            <tr><td class="px-6 py-4 font-medium">Cost</td><td class="px-6 py-4 text-slate-500">Salary, recruiter fees, equipment</td><td class="px-6 py-4">One flat fee, AI at cost</td></tr>
+          </tbody>
+        </table>
       </div>
-      <div class="mx-auto mt-16 grid max-w-2xl grid-cols-1 gap-8 lg:max-w-4xl lg:grid-cols-2">
-        <div class="rounded-2xl bg-gray-900 p-8 text-white"><p class="text-sm font-semibold text-indigo-300">Catering</p><h3 class="mt-2 text-xl font-semibold">Operations platform</h3><p class="mt-3 text-gray-300">Orders, kitchens, couriers and invoicing for a catering business, built and maintained by our agents.</p></div>
-        <div class="rounded-2xl bg-gray-900 p-8 text-white"><p class="text-sm font-semibold text-indigo-300">Hospitality hiring</p><h3 class="mt-2 text-xl font-semibold">Recruiting screener</h3><p class="mt-3 text-gray-300">Ranks candidates against a role for a hospitality recruiter, built and maintained by our agents.</p></div>
+    </div>
+  </section>
+
+  <!-- In production -->
+  <section class="bg-slate-900 py-24 text-white">
+    <div class="mx-auto max-w-6xl px-6">
+      <div class="max-w-2xl"><p class="text-sm font-semibold text-brand-400">In production</p><h2 class="mt-2 text-4xl font-bold tracking-tight">Real businesses already run on it</h2></div>
+      <div class="mt-12 grid gap-6 md:grid-cols-2">
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-8"><p class="text-sm text-brand-400">Catering</p><h3 class="mt-2 text-xl font-semibold">Operations platform</h3><p class="mt-3 text-slate-300">Orders, kitchens, couriers and invoicing for a catering business, built and maintained by our agents.</p></div>
+        <div class="rounded-2xl border border-white/10 bg-white/5 p-8"><p class="text-sm text-brand-400">Hospitality hiring</p><h3 class="mt-2 text-xl font-semibold">Recruiting screener</h3><p class="mt-3 text-slate-300">Ranks candidates against a role for a hospitality recruiter, built and maintained by our agents.</p></div>
       </div>
     </div>
   </section>
 
   <!-- Pricing -->
-  <section id="pricing" class="bg-gray-50 py-24 sm:py-32">
-    <div class="mx-auto max-w-7xl px-6 lg:px-8">
-      <div class="mx-auto max-w-2xl sm:text-center">
-        <h2 class="text-base font-semibold leading-7 text-indigo-600">Pricing</h2>
-        <p class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">One flat fee. AI at cost.</p>
-        <p class="mt-6 text-lg leading-8 text-gray-600">No hourly billing and no surprises: you know the fee up front and see every token you use.</p>
-      </div>
-      <div class="mx-auto mt-16 max-w-2xl rounded-3xl bg-white ring-1 ring-gray-200 lg:flex lg:max-w-4xl">
-        <div class="p-8 sm:p-10 lg:flex-auto">
-          <h3 class="text-2xl font-bold tracking-tight">Managed agent fleet</h3>
-          <p class="mt-4 text-gray-600">Setup, the agents and our oversight in one monthly subscription. The AI models they use are passed through at what we pay, itemised on your invoice.</p>
-          <ul class="mt-8 grid grid-cols-1 gap-3 text-sm leading-6 text-gray-600 sm:grid-cols-2">
-            <li class="flex gap-x-3"><span class="text-indigo-600">✓</span>Setup on your existing systems</li>
-            <li class="flex gap-x-3"><span class="text-indigo-600">✓</span>Bug fixes and feature requests</li>
-            <li class="flex gap-x-3"><span class="text-indigo-600">✓</span>Monitoring, day and night</li>
-            <li class="flex gap-x-3"><span class="text-indigo-600">✓</span>Updates and security patches</li>
-            <li class="flex gap-x-3"><span class="text-indigo-600">✓</span>Human oversight of every agent</li>
-            <li class="flex gap-x-3"><span class="text-indigo-600">✓</span>Cancel any time, keep your code</li>
+  <section id="pricing" class="py-24">
+    <div class="mx-auto max-w-4xl px-6">
+      <div class="text-center"><p class="text-sm font-semibold text-brand-600">Pricing</p><h2 class="mt-2 text-4xl font-bold tracking-tight">One flat fee. AI at cost.</h2><p class="mx-auto mt-4 max-w-xl text-lg text-slate-600">No hourly billing. You know the fee up front and see every token you use.</p></div>
+      <div class="mt-12 grid overflow-hidden rounded-3xl border border-slate-200 md:grid-cols-5">
+        <div class="p-8 md:col-span-3">
+          <h3 class="text-2xl font-bold">Managed agent fleet</h3>
+          <p class="mt-3 text-slate-600">Setup, the agents and our oversight in one monthly subscription. The AI models they use pass through at what we pay, itemised on your invoice.</p>
+          <ul class="mt-6 grid gap-2 text-sm text-slate-700 sm:grid-cols-2">
+            <li>✓ Setup on your existing systems</li><li>✓ Bug fixes and feature requests</li><li>✓ Monitoring, day and night</li><li>✓ Updates and security patches</li><li>✓ Human oversight of every agent</li><li>✓ Cancel any time, keep your code</li>
           </ul>
         </div>
-        <div class="-mt-2 p-2 lg:mt-0 lg:w-full lg:max-w-sm lg:flex-shrink-0">
-          <div class="flex h-full flex-col justify-center rounded-2xl bg-gray-900 py-10 px-8 text-center">
-            <p class="text-base font-semibold text-gray-300">Flat monthly fee</p>
-            <p class="mt-4 text-sm text-gray-400">+ AI usage at cost</p>
-            <a href="https://amar.io/meet" class="mt-8 block rounded-md bg-indigo-500 px-3 py-2.5 text-sm font-semibold text-white hover:bg-indigo-400">Get a quote</a>
-            <p class="mt-4 text-xs text-gray-400">Priced to the size of your systems, agreed on the first call.</p>
-          </div>
+        <div class="flex flex-col justify-center bg-slate-50 p-8 text-center md:col-span-2">
+          <p class="text-sm font-medium text-slate-500">Flat monthly fee</p>
+          <p class="mt-1 text-sm text-slate-500">+ AI usage at cost</p>
+          <a href="https://amar.io/meet" class="mt-6 rounded-full bg-slate-900 px-5 py-3 text-sm font-semibold text-white hover:bg-slate-700">Get a quote</a>
+          <p class="mt-3 text-xs text-slate-400">Sized to your systems on the first call.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- FAQ -->
-  <section id="faq" class="py-24 sm:py-32">
-    <div class="mx-auto max-w-3xl px-6 lg:px-8">
-      <h2 class="text-3xl font-bold tracking-tight">Questions</h2>
-      <dl class="mt-10 divide-y divide-gray-200">
-        <div class="py-6"><dt class="font-semibold">Do I really need no engineers?</dt><dd class="mt-2 text-gray-600">Yes. You describe what you want; the agents build and maintain it, and we supervise them.</dd></div>
-        <div class="py-6"><dt class="font-semibold">What if an agent gets something wrong?</dt><dd class="mt-2 text-gray-600">Every change is tested and previewed before it goes live, nothing outside the rules you set ships without your yes, and any change can be rolled back.</dd></div>
-        <div class="py-6"><dt class="font-semibold">Which AI do the agents use?</dt><dd class="mt-2 text-gray-600">Leading models such as Anthropic's Claude, chosen per task. You pay what the provider charges us, with no markup.</dd></div>
-        <div class="py-6"><dt class="font-semibold">Can you take over software we already have?</dt><dd class="mt-2 text-gray-600">Yes. We start from your existing code, hosting and tools, wherever they live.</dd></div>
+  <section id="faq" class="bg-slate-50/60 py-24">
+    <div class="mx-auto max-w-3xl px-6">
+      <h2 class="text-4xl font-bold tracking-tight">Questions</h2>
+      <dl class="mt-10 space-y-4">
+        <div class="rounded-2xl border border-slate-200 bg-white p-6"><dt class="font-semibold">Do I really need no engineers?</dt><dd class="mt-2 text-slate-600">Yes. You describe what you want; the agents build and maintain it, and we supervise them.</dd></div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-6"><dt class="font-semibold">What if an agent gets something wrong?</dt><dd class="mt-2 text-slate-600">Every change is tested and previewed before it goes live, nothing outside your rules ships without your yes, and any change can be rolled back.</dd></div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-6"><dt class="font-semibold">Which AI do the agents use?</dt><dd class="mt-2 text-slate-600">Leading models such as Anthropic's Claude, chosen per task. You pay what the provider charges us, with no markup.</dd></div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-6"><dt class="font-semibold">Can you take over software we already have?</dt><dd class="mt-2 text-slate-600">Yes. We start from your existing code, hosting and tools, wherever they live.</dd></div>
       </dl>
     </div>
   </section>
 
   <!-- CTA -->
-  <section class="relative isolate overflow-hidden bg-gray-900 py-20">
-    <div class="mx-auto max-w-2xl px-6 text-center">
-      <p class="text-3xl font-bold tracking-tight text-white">Stop hiring for software. Start shipping.</p>
-      <a href="https://amar.io/meet" class="mt-8 inline-block rounded-md bg-indigo-500 px-4 py-2.5 text-sm font-semibold text-white hover:bg-indigo-400">Book a free call</a>
+  <section class="relative overflow-hidden py-24">
+    <div class="glow absolute inset-0 -z-10"></div>
+    <div class="mx-auto max-w-3xl px-6 text-center">
+      <h2 class="text-4xl font-extrabold tracking-tight sm:text-5xl">Stop hiring for software.<br>Start shipping.</h2>
+      <a href="https://amar.io/meet" class="mt-8 inline-block rounded-full bg-brand-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-brand-600/25 hover:bg-brand-700">Book a demo</a>
     </div>
   </section>
 </main>
 
-<footer class="bg-gray-900 border-t border-white/10">
-  <div class="mx-auto max-w-7xl px-6 py-10 text-sm text-gray-400 lg:px-8">
-    <p>Amar Systems Ltd. Registered in England and Wales, company no. 17364663.</p>
-    <p>Registered office: 71-75 Shelton Street, Covent Garden, London WC2H 9JQ. <a href="mailto:yousef@amar.io" class="underline">yousef@amar.io</a></p>
+<footer class="border-t border-slate-200">
+  <div class="mx-auto flex max-w-6xl flex-col gap-2 px-6 py-10 text-sm text-slate-500 sm:flex-row sm:justify-between">
+    <div><p>Amar Systems Ltd. Registered in England and Wales, company no. 17364663.</p><p>Registered office: 71-75 Shelton Street, Covent Garden, London WC2H 9JQ.</p></div>
+    <a href="mailto:yousef@amarsystems.co.uk" class="hover:text-slate-900">yousef@amarsystems.co.uk</a>
   </div>
 </footer>
 </body>
